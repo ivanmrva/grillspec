@@ -19,4 +19,4 @@ The Grill Spec plugin: 40 skills (one conductor, 39 workers) and the engines the
 - Adding an ID type: add it to the TYPES set in every tool that carries one (selfcheck enforces equality), plus PREFIX_OWNER and ID_LAYER in `lint_spec.py`.
 
 ## Open decisions (owner)
-- "Written under" paths: grill and derive skills use unnumbered leaf paths (`requirements/data/`), exec skills and the conductor use numbered ones (`12-operate/`, `spec/09-solution/...`). Pick one direction.
+- "Written under" paths: grill and derive skills use unnumbered leaf paths (`requirements/data/`), the exec skills (deploy-release, audit-*, implement-task) and `lint_spec.py` use numbered ones (`12-operate/`, `spec/09-solution/...`). Pick one direction.
