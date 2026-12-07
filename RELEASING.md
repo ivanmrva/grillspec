@@ -27,9 +27,7 @@ python build/build.py marketplace
 # marketplace branch. Do not replace the canonical source on main.
 ```
 
-Create the version tag and GitHub release from the resulting `marketplace` commit. Attach
-`dist/grillspec-marketplace.zip`, `dist/grillspec-skills.zip`, both host-specific plugin ZIPs, and
-any cluster ZIPs. The catalogs on `main` already resolve the `marketplace` branch.
+Default release: bump both plugin.json versions, add a CHANGELOG entry, run the checks below, commit to main, add an annotated tag vX.Y.Z and push main with the tag, then publish dist/marketplace/plugins/grillspec/ to the marketplace branch. Installation resolves the marketplace branch, so a GitHub release with the ZIP assets is optional and made only on request.
 
 Install:
 
